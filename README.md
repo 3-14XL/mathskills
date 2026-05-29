@@ -1,4 +1,3 @@
-
 # Statistical Analysis Tool 📊
 
 A simple command-line tool written in Go that generates random numbers and calculates key statistical measures including mean, median, variance, and standard deviation.
@@ -53,6 +52,7 @@ go run main.go `filename` `count` [`max_value`]
 |
  Default
 |
+
 |
 `filename`
 |
@@ -60,6 +60,7 @@ go run main.go `filename` `count` [`max_value`]
 |
  —
 |
+
 |
 `count`
 |
@@ -67,6 +68,7 @@ go run main.go `filename` `count` [`max_value`]
 |
  —
 |
+
 |
 `max_value`
 |
