@@ -54,16 +54,6 @@ go run main.go `filename` `count` [`max_value`]
  Default
 |
 |
-'----------'
-
-|
-'-------------'
-
-|
-'---------'
-
-|
-|
 `filename`
 |
  Name of the file with extention to write numbers (required) (ex.: data.txt)
