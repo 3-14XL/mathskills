@@ -47,35 +47,35 @@ go run main.go `filename` `count` [`max_value`]
 
 |
  Argument
-|
- Description
-|
+    |
+Description
+    |
  Default
-|
+    |
 
 |
 `filename`
-|
+    |
  Name of the file with extention to write numbers (required) (ex.: data.txt)
-|
+    |
  —
-|
+    |
 
 |
 `count`
-|
+    |
  Number of random values to generate (required)
-|
+    |
  —
-|
+    |
 
 |
 `max_value`
-|
+    |
  Maximum value for random numbers (optional)
-|
+    |
  999
-|
+    |
 
 ### Examples
 
