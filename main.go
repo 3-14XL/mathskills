@@ -4,12 +4,12 @@ import (
 	"bufio"
 	"fmt"
 	"math"
-	"math/rand"
+	//"math/rand"
 	"os"
 	"sort"
 	"strconv"
 	"strings"
-	"time"
+	//"time"
 )
 
 // Opening a file and reads numbers from it
