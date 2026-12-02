@@ -4,6 +4,9 @@ import (
 	"bufio"
 	"fmt"
 	"math"
+	"math/rand"
+	"time"
+
 	//"math/rand"
 	"os"
 	"sort"
@@ -109,7 +112,7 @@ func main() {
 		// Display usage instructions if no argument provided
 		fmt.Println("Usage: go run main.go <filename.txt> <count of numbers to generate> [<max value of each number>]")
 		return
-	}/*
+	}
 	// Parse the count argument (number of random numbers to generate)
 	var count int
 	_, err := fmt.Sscanf(os.Args[2], "%d", &count)
@@ -149,7 +152,7 @@ func main() {
 		}
 	}
 	// Get the filename from command-line arguments
-*/	filename := os.Args[1]
+	filename := os.Args[1]
 	// Read data from the file
 	data, err := readData(filename)
 	if err != nil {
